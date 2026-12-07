@@ -1,8 +1,8 @@
 # Astral Age Sprint — One Minute of Star Magic
 
-![repo](https://img.shields.io/badge/repo-astral--age--sprint-7b5cff)
-![bounty](https://img.shields.io/badge/bounty-Astral%20Age%20Sprint-ff6ec7)
-![makefun](https://img.shields.io/badge/make.fun-judged--artifact-00d4ff)
+[![make.fun · u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![rank](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/hanifestore/astral-age-sprint/rank.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+[![reward](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/hanifestore/astral-age-sprint/reward.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
 
 A 48-second vertical pilot for an 80s New Age space magic fantasy series,
 made entirely by its own program: nebula skies, chrome geometry, glowing
@@ -47,7 +47,14 @@ attack/release crossfades, no samples.
 
 Built for the make.fun bounty **Astral Age Sprint: One Minute of Star
 Magic** — a 30–90 second vertical video pilot for an 80s New Age space
-magic fantasy series.
+magic fantasy series. See the bounty: https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c
+
+## Run it
+
+```sh
+python3 generate_video.py   # renders the 8 shots + pad.wav, then encodes video.mp4
+python3 main.py             # copies keyframes.jpg to /output/entry.png
+```
 
 ## License
 
